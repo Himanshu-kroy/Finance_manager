@@ -1,0 +1,232 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0b0b0f;
+    color: #e5e7eb;
+}
+
+/* BACKGROUND GLOW */
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08), transparent);
+    top: -150px;
+    left: -150px;
+    filter: blur(120px);
+    pointer-events: none;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    padding: 30px 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(25px);
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* 🔥 FIX SIDEBAR */
+.sidebar a {
+    display: block;
+    margin: 14px 0;
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: white;
+}
+
+/* MAIN */
+.main {
+    margin-left: 260px;
+    padding: 40px;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* TEXT */
+h3 {
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.income { color: #22c55e; }
+.expense { color: #ef4444; }
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    color: #9ca3af;
+    padding-bottom: 10px;
+}
+
+td {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ROW HOVER */
+tr:hover {
+    background: rgba(255,255,255,0.03);
+}
+
+/* 🔥 FIX ACTION LINKS */
+a {
+    color: #60a5fa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* FORM CARD */
+.form-card {
+    margin-top: 30px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    max-width: 600px;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+/* INPUT */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.06);
+    color: white;
+}
+
+input:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(255,255,255,0.15);
+}
+
+/* BUTTON */
+button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: white;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* FILTER FORM FIX */
+.filter-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(20px);
+    max-width: 800px;
+}
+
+/* FORM LAYOUT */
+.filter-form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* INPUT + SELECT FIX */
+.filter-form select,
+.filter-form input {
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    min-width: 150px;
+}
+
+/* 🔥 FIX DROPDOWN TEXT VISIBILITY */
+.filter-form select option {
+    color: black;   /* dropdown list text */
+    background: white;
+}
+
+/* BUTTON */
+.filter-form button {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+    font-weight: 600;
+}
